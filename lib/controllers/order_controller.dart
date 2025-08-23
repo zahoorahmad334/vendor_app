@@ -9,9 +9,9 @@ class OrderController {
   // Method to GET order by buyer ID
   Future<List<Order>> loadOrders({required String vendorId}) async {
     try {
-      // Send an http GET request to get the orders by the vendorid
+      // Send an http GET request to get the orders by the buyerId
       http.Response response = await http.get(
-        Uri.parse('$uri/api/orders/vendors/$vendorId'),
+        Uri.parse('$uri/api/orders/$vendorId'),
         headers: <String, String>{
           "Content-Type": 'application/json; charset=UTF-8',
         },
@@ -38,7 +38,7 @@ class OrderController {
     }
   }
 
-  // Delete order by id
+  // Delete order bu id
   Future<void> deleteOrder({required String id, required context}) async {
     try {
       http.Response response = await http.delete(

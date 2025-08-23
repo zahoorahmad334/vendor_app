@@ -27,7 +27,7 @@ class _OrderScreenState extends ConsumerState<OrderScreen> {
       final OrderController orderController = OrderController();
       try {
         final orders = await orderController.loadOrders(vendorId: user.id);
-        ref.read(orderProvider.notifier).setOrder(orders);
+        ref.read(orderProvider.notifier).setOrders(orders);
       } catch (e) {
         print("Error Fetching orders $e");
       }

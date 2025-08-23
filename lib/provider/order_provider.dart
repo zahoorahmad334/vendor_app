@@ -4,8 +4,8 @@ import 'package:vendor_store/models/order.dart';
 class OrderProvider extends StateNotifier<List<Order>> {
   OrderProvider() : super([]);
 
-  // Set the list for orders
-  void setOrder(List<Order> orders) {
+  // set the list of orders
+  void setOrders(List<Order> orders) {
     state = orders;
   }
 }
